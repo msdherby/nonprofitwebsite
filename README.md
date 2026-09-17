@@ -24,7 +24,7 @@ Live site: [laraquefamilyfoundation.org](https://laraquefamilyfoundation.org)
 | Full mission page | `#/mission` |
 | Contact | `contact.html` |
 | Our Events | [landsquadretreat.com](https://www.landsquadretreat.com/) |
-| Donate | Opens an email to info@wholesalinglandqueen.com |
+| Donate | [communitybuildersclassic.org/sponsors](https://communitybuildersclassic.org/sponsors) |
 | Pilot Project | [communitybuildersclassic.org](https://communitybuildersclassic.org) |
 
 Each page begins with a comment banner such as `<!-- ====== EVENTS ====== -->`. Search for the banner to find the section you want to edit.
