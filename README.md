@@ -22,9 +22,9 @@ Live site: [laraquefamilyfoundation.org](https://laraquefamilyfoundation.org)
 | Home | `#/` |
 | Our Mission | `#/our-mission` |
 | Full mission page | `#/mission` |
-| Our Events | `#/events` |
-| Donate | `#/donate` |
 | Contact | `contact.html` |
+| Our Events | [landsquadretreat.com](https://www.landsquadretreat.com/) |
+| Donate | Opens an email to info@wholesalinglandqueen.com |
 | Pilot Project | [communitybuildersclassic.org](https://communitybuildersclassic.org) |
 
 Each page begins with a comment banner such as `<!-- ====== EVENTS ====== -->`. Search for the banner to find the section you want to edit.
@@ -59,9 +59,8 @@ To swap a photo, replace the long `src="data:image/webp;base64,..."` value with 
 
 ## Still To Do
 
-1. Donation buttons pointed at a payment processor
-2. Photo for the events page, currently a labeled placeholder
-3. Contact form connected to a handler that delivers to admin@laraquefamilyfoundation.org
+1. Contact form connected to a handler that delivers to admin@laraquefamilyfoundation.org
+2. A payment processor, if donations should be taken on the site rather than by email
 
 For the contact form, [Formspree](https://formspree.io) or Netlify Forms both work without a backend. Add the endpoint to the form `action` and remove the placeholder script.
 
